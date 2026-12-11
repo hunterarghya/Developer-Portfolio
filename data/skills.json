@@ -129,7 +129,7 @@
           "slug": "docker"
         },
         {
-          "name": "AWS",
+          "name": "AWS Lightsail",
           "slug": "amazonwebservices"
         },
         {
@@ -143,18 +143,6 @@
         {
           "name": "GitHub Actions",
           "slug": "githubactions"
-        },
-        {
-          "name": "Argo CD",
-          "slug": "argo"
-        },
-        {
-          "name": "Prometheus",
-          "slug": "prometheus"
-        },
-        {
-          "name": "Grafana",
-          "slug": "grafana"
         },
         {
           "name": "Uptime Kuma",
