@@ -21,16 +21,8 @@
           "slug": "go"
         },
         {
-          "name": "Java",
-          "slug": "openjdk"
-        },
-        {
           "name": "SQL",
           "slug": "postgresql"
-        },
-        {
-          "name": "Bash",
-          "slug": "gnubash"
         }
       ]
     },
